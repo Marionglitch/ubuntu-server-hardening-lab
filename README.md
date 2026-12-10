@@ -11,13 +11,13 @@ Small hands-on lab where I hardened a fresh Ubuntu Server virtual machine runnin
 - Created a second user with sudo privileges
 
 ## Screenshots
-  ![Installing the firewall and enabling it](Intalling%20the%20firewall%20and%20enabling%20it.png)
-  ![SSH disable root login](o1-ssh-disable-root-login.png)
-  ![Hardening SSH](Hardening%20SSH.png)
-  ![SSH service active and running](04-SSH-service-active-and-running.png)
-  ![Enable automatic updates](05-enable-automatic-updates.png)
-  ![Created second user](06-created-second-user.png)
-  ![Final hardening summary](07-final-hardening-summary.png)
+- [Installing the firewall and enabling it](Intalling%20the%20firewall%20and%20enabling%20it.png)
+- [SSH disable root login](o1-ssh-disable-root-login.png)
+- [Hardening SSH](Hardening%20SSH.png)
+- [SSH service active and running](04-SSH-service-active-and-running.png)
+- [Enable automatic updates](05-enable-automatic-updates.png)
+- [Created second user](06-created-second-user.png)
+- [Final hardening summary](07-final-hardening-summary.png)
 
 ## Why this matters
 Hardening a Linux server is one of the first real defensive skills in cybersecurity.  
